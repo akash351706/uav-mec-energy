@@ -1,0 +1,10 @@
+[{"name":"H60 M1","pd":{"channel":"fs","power":"par","H":60.0},"K":4},
+ {"name":"H150 M1","pd":{"channel":"fs","power":"par","H":150.0},"K":4},
+ {"name":"H200 M1","pd":{"channel":"fs","power":"par","H":200.0},"K":4},
+ {"name":"H60 M3","pd":{"channel":"los","power":"par","H":60.0},"K":4},
+ {"name":"H150 M3","pd":{"channel":"los","power":"par","H":150.0},"K":4},
+ {"name":"H200 M3","pd":{"channel":"los","power":"par","H":200.0},"K":4},
+ {"name":"B0.05 M1","pd":{"channel":"fs","power":"par","B":50000.0},"K":4},
+ {"name":"B0.2 M1","pd":{"channel":"fs","power":"par","B":200000.0},"K":4},
+ {"name":"B0.05 M3","pd":{"channel":"los","power":"par","B":50000.0},"K":4},
+ {"name":"B0.2 M3","pd":{"channel":"los","power":"par","B":200000.0},"K":4}]
