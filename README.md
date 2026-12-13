@@ -2,10 +2,12 @@
 
 Simulation code and raw results for the manuscript of the same title (author: Akash B, Rajalakshmi Engineering College).
 
+> **Revised manuscript (Dec 2026):** *Trajectory and Offloading Design for Deadline-Constrained UAV-Aided Mobile Edge Computing: A Per-Bit-Time Majorization Approach under Realistic Channel and Propulsion Models.* The revision adds small-scale fading, online bit adaptation, a decoupled baseline, altitude and bandwidth sweeps, a two-UAV extension, a comparison with a Jeong et al.-style design and an ablation. See **[REVISION.md](REVISION.md)** for the scripts, commands and raw results of these experiments.
+
 
 ## Key results
 
-**Energy versus propulsion energy (weighted objective, Section 5.11 of the paper).** A small weight on propulsion energy cuts it by about 22% for 3.5% more communication and computing energy (free-space channel).
+**Energy versus propulsion energy (weighted objective, Section 5.13 of the revised paper).** A small weight on propulsion energy cuts it by about 22% for 3.5% more communication and computing energy (free-space channel).
 
 ![Trade-off between communication energy and propulsion energy](fig8.png)
 
