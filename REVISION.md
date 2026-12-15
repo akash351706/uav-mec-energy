@@ -12,3 +12,17 @@ New scripts and raw results added for the revised manuscript. The original code 
 | 5.18 Ablation | `ablation.py` | `python3 ablation.py 60` | `res_ablation.json`, `summary_ablation.json` |
 
 Run the `analyze_*.py` and `fig_*.py` scripts after the corresponding experiment to regenerate the summaries and figures. Seeds: placements 2026; fading 50,000 + placement index; online study 70,000 + placement index.
+
+## Second revision (15 Dec 2026)
+
+| Manuscript | What | Command | Raw result |
+|---|---|---|---|
+| Sec. 4.6, 5.18, Table 13 | Algorithm 1-PC: joint path, bits, transmission times and powers | `python3 pc.py 30 res_pc.json 1` | `res_pc.json` |
+| Sec. 5.17, Table 12 | Jeong-style design with noise sigma2/K per sub-band | `python3 jeong2.py 30 res_jeong2.json` | `res_jeong2.json` |
+| Sec. 5.3, Table 2 | Fly-hover-return baseline (searched hover point and speed) | `python3 rev2.py fhr 40 1` | `res_fhr.json` |
+| Sec. 5.13, Table 8, Fig. 10 | Weighted objective, joint solver also started from the comm-only path | `python3 rev2.py joint 40 1` | `res_joint2.json` |
+| Sec. 5.11, Table 6, Fig. 8 | M2 under Rician/Rayleigh block fading | `python3 rev2.py fading2 100 1` | `res_fading_m2.json` |
+| Sec. 5.20, Table 15 | Motion within a slot; causal UAV computing; slot length T/(N+1) | `python3 rev2.py motion|causal|delta 40 1` | `res_motion.json`, `res_causal.json`, `res_delta.json` |
+
+All commands: `./run_rev2.sh`. Summary: `python3 analyze_rev2.py` (writes `summary_rev2.json`). Figures 2, 8, 9, 10, 11: `python3 fig_rev2.py`.
+Note: `jeong.py` (first revision) charged the full-band noise power to every FDMA sub-band; `jeong2.py` corrects this and is the one used in the manuscript.
