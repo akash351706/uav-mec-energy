@@ -38,7 +38,7 @@ ax[0, 0].legend(loc="lower left"); fig.tight_layout(); fig.savefig("fig2.png"); 
 # Fig. 9: online re-optimization
 S = json.load(open("summary_online.json")); M = ["M1", "M2", "M3", "M4"]; x = np.arange(4)
 fig, ax = plt.subplots(1, 2, figsize=(7.2, 3.1), sharey=True)
-labs = ["No fading (plan)", "Static execution", "Online (Algorithm 2)", "Full-CSI bound"]
+labs = ["No fading (plan)", "Static execution", "Online (Algorithm 2)", "Full-CSI bound (planned path)"]
 sty = [("#7f7f7f", "s"), ("#b2182b", "v"), ("#1f4e79", "o"), ("#e69f00", "D")]
 for j, (kf, ttl) in enumerate((("5dB", "Rician, K = 5 dB"), ("Rayleigh", "Rayleigh"))):
     a = ax[j]
@@ -52,6 +52,8 @@ fig.tight_layout(rect=(0, 0.08, 1, 1)); fig.savefig("fig10_online.png"); plt.clo
 
 # Fig. 11: two UAVs
 D = json.load(open("res_multi.json")); SM = json.load(open("summary_multi.json"))
+for m_, x_ in zip(("M1", "M3", "M4"), json.load(open("res_multi2b.json"))):   # third revision: noise power scaled with bandwidth
+    SM[m_]["one2B"] = float(np.mean(x_["one2B"]))
 fig = plt.figure(figsize=(7.2, 6.6)); gs = fig.add_gridspec(2, 2, height_ratios=[1.05, 0.85]); dep = np.array([[-100, 0], [100, 0]])
 for j, (bi, ttl) in enumerate(((0, "M1, placement 1"), (2, "M4, placement 1"))):
     a = fig.add_subplot(gs[0, j]); r = D[bi]["res"][0]; Q = np.array(r["Q"]); w = np.array(r["w"])

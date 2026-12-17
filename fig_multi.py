@@ -1,5 +1,8 @@
 import json, numpy as np, matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
 D = json.load(open("res_multi.json")); S = json.load(open("summary_multi.json"))
+# third revision: single UAV with 2B recomputed with the noise power scaled with the bandwidth (multi2b.py)
+for m, x in zip(("M1", "M3", "M4"), json.load(open("res_multi2b.json"))):
+    S[m]["one2B"] = float(np.mean(x["one2B"]))
 fig, ax = plt.subplots(1, 3, figsize=(12, 3.9))
 dep = np.array([[-100, 0], [100, 0]])
 for j, (bi, ttl) in enumerate(((0, "(a) M1, placement 1"), (2, "(b) M4, placement 1"))):

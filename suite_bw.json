@@ -1,0 +1,4 @@
+[{"name": "B0.05 M1", "pd": {"channel": "fs", "power": "par", "B": 50000.0}, "K": 4},
+ {"name": "B0.2 M1", "pd": {"channel": "fs", "power": "par", "B": 200000.0}, "K": 4},
+ {"name": "B0.05 M3", "pd": {"channel": "los", "power": "par", "B": 50000.0}, "K": 4},
+ {"name": "B0.2 M3", "pd": {"channel": "los", "power": "par", "B": 200000.0}, "K": 4}]

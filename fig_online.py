@@ -5,7 +5,7 @@ fig, ax = plt.subplots(1, 2, figsize=(9.6, 3.6))
 for j, (kf, ttl) in enumerate((("5dB", "(a) Rician, K = 5 dB"), ("Rayleigh", "(b) Rayleigh"))):
     a = ax[j]
     vals = [[S[m]["E"] for m in M], [S[m][kf]["static"] for m in M], [S[m][kf]["online"] for m in M], [S[m][kf]["genie"] for m in M]]
-    labs = ["No fading (plan)", "Static execution", "Online re-optimization", "Full-CSI bound"]
+    labs = ["No fading (plan)", "Static execution", "Online re-optimization", "Full-CSI bound (planned path)"]
     cols = ["#7f7f7f", "#d62728", "#1f77b4", "#2ca02c"]
     for i, (v, l, c) in enumerate(zip(vals, labs, cols)):
         a.bar(x + (i - 1.5) * wdt, v, wdt, label=l, color=c)

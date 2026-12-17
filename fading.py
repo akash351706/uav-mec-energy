@@ -18,7 +18,7 @@ class PrmM(Prm):
 
     @property
     def gamma(self):
-        g = self.Pu * 10 ** (self.beta0_dB / 10) / 10 ** ((self.sig2_dBm - 30) / 10)
+        g = Prm.gamma.fget(self)
         return g * 10 ** (-self.margin_dB / 10)
 
 

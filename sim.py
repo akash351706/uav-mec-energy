@@ -18,7 +18,8 @@ class Prm:
     B: float = 0.1e6
     Pu: float = 1.0
     beta0_dB: float = -60.0
-    sig2_dBm: float = -110.0
+    sig2_dBm: float = -110.0  # noise power in the reference bandwidth B_ref
+    B_ref: float = 0.1e6      # noise power scales with B: sigma^2 = sig2(B_ref) * B / B_ref
     L: float = 20.0           # Mbit per terminal
     C: float = 2000.0         # cycles / bit
     ku: float = 1e-27
@@ -47,7 +48,8 @@ class Prm:
 
     @property
     def gamma(self):
-        return self.Pu * 10 ** (self.beta0_dB / 10) / 10 ** ((self.sig2_dBm - 30) / 10)
+        noise = 10 ** ((self.sig2_dBm - 30) / 10) * self.B / self.B_ref
+        return self.Pu * 10 ** (self.beta0_dB / 10) / noise
 
     @property
     def cd(self):

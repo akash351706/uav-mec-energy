@@ -2,8 +2,9 @@
 
 Simulation code and raw results for the manuscript of the same title (author: Akash B, Rajalakshmi Engineering College).
 
-> **Revised manuscript (Dec 2026):** *Trajectory and Offloading Design for Deadline-Constrained UAV-Aided Mobile Edge Computing: A Per-Bit-Time Majorization Approach under Realistic Channel and Propulsion Models.* The revision adds small-scale fading, online bit adaptation, a decoupled baseline, altitude and bandwidth sweeps, a two-UAV extension, a comparison with a Jeong et al.-style design and an ablation. See **[REVISION.md](REVISION.md)** for the scripts, commands and raw results of these experiments.
-
+> **Manuscript (Dec 2026):** *Trajectory and Offloading Design for Deadline-Constrained UAV-Aided Mobile Edge Computing: A Per-Bit-Time Majorization Approach under Realistic Channel and Propulsion Models* (Akash B, A. Asha), with supplementary material. **[REVISION.md](REVISION.md)** maps every table and figure of the paper and the supplement to the script and raw result file that produce it.
+>
+> Note (17 Dec 2026): the noise power now scales with the bandwidth (`B_ref` in `sim.py`). Results at the default 0.1 MHz are unchanged; the bandwidth sweep (`res_bw.json`) and the single-UAV-with-2B comparison (`res_multi2b.json`) were recomputed.
 
 ## Key results
 

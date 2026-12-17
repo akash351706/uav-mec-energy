@@ -26,3 +26,18 @@ Run the `analyze_*.py` and `fig_*.py` scripts after the corresponding experiment
 
 All commands: `./run_rev2.sh`. Summary: `python3 analyze_rev2.py` (writes `summary_rev2.json`). Figures 2, 8, 9, 10, 11: `python3 fig_rev2.py`.
 Note: `jeong.py` (first revision) charged the full-band noise power to every FDMA sub-band; `jeong2.py` corrects this and is the one used in the manuscript.
+
+## Third revision (17 Dec 2026)
+
+Answers an internal review of 16 Dec 2026.
+
+| Paper item | Script | Raw results |
+|---|---|---|
+| Noise power proportional to bandwidth (`Prm.B_ref` in `sim.py`; also `fading.py`, `jeong.py`, `jeong2.py`) | - | default-bandwidth results unchanged |
+| Supplement Table S3 (bandwidth rows), Section S4 | `python exp.py suite_bw.json res_bw.json 40` | `res_bw.json` |
+| Supplement Table S4 (1 UAV with 2B), Fig. S2c | `python multi2b.py` | `res_multi2b.json` |
+| Table 2 (third start), Section 5.3 multi-start test, Table 9 (power-controlled fly-hover-return, Jeong-style path with power control, third start) | `python rev3.py 30 res_rev3.json 20` | `res_rev3.json` |
+| Summaries | `python analyze_rev3.py` | `summary_rev3.json` |
+| Figures (fig2, fig8, fig9_fading, fig10_online, fig11_multi) | `python fig_rev2.py` | as above |
+
+`rev3.py` reuses the searched fly-hover-return points of `res_fhr.json` and the Algorithm 1-PC results of `res_pc.json`.

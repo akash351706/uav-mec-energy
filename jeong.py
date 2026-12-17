@@ -38,7 +38,7 @@ def dinv_gain(x, p):
 
 
 def sig2(p):
-    return 10 ** ((p.sig2_dBm - 30) / 10)
+    return 10 ** ((p.sig2_dBm - 30) / 10) * p.B / p.B_ref
 
 
 def bits_step(q, w, p, b0=None):
